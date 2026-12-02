@@ -1,0 +1,94 @@
+
+/* =================================
+   EXTERNAL CSS
+   CHITKARA UNIVERSITY WEBSITE
+================================= */
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    background-color: #f4f4f4;
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Links */
+nav a {
+    padding: 12px 15px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+/* Navigation Hover */
+nav a:hover {
+    background-color: #b5121b;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Section Headings */
+.container h2 {
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Course and Facility Cards */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Card Paragraph */
+.card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* About Section */
+.about-box {
+    border-left: 5px solid #b5121b;
+}
+
+/* Form Styling */
+.form-box {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Input Focus */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #b5121b;
+    border-color: #b5121b;
+}
+
+/* Footer Styling */
+footer {
+    line-height: 1.8;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 700px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        margin: 5px;
+        padding: 10px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+

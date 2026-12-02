@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: white;
+        }
+
+        .form {
+            width: 338px;
+            margin: 50px auto;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            background: #e8f0fe;
+            border: none;
+            box-sizing: border-box;
+        }
+
+        input:invalid {
+            border: 1px solid red;
+        }
+
+        button {
+            width: 100%;
+            padding: 9px;
+            margin-top: 12px;
+            background: rgb(14, 83, 174);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form">
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" required
+               minlength="3" maxlength="40"
+               placeholder="Enter full name">
+
+        <label>Email Address:</label>
+        <input type="email" required
+               placeholder="Enter email address">
+
+        <label>Mobile Number:</label>
+        <input type="tel" required
+               pattern="[0-9]{10}"
+               title="Enter a 10-digit mobile number"
+               placeholder="Enter mobile number">
+
+        <label>Age (Years):</label>
+        <input type="number" required
+               min="16" max="30">
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <select required>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Create Password:</label>
+        <input type="password" required
+               minlength="8" maxlength="20"
+               placeholder="Create password">
+
+        <button type="submit">Register Student</button>
+    </form>
+
+</div>
+
+</body>
+</html>

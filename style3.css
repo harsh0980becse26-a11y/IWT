@@ -1,0 +1,306 @@
+
+/* =====================================
+   EXPERIMENT 13
+   PRODUCT / SERVICE CARD LAYOUT
+===================================== */
+
+
+/* Universal Selector */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+    color: #333;
+}
+
+
+/* Header */
+
+.header {
+    background-color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+}
+
+.logo h1 {
+    color: #b5121b;
+    font-size: 25px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: gray;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b5121b;
+}
+
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(120deg, #8f1019, #c52a34);
+    color: white;
+    padding: 75px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: white;
+    color: #b5121b;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+/* Services Section */
+
+.services-section {
+    padding: 60px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #b5121b;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #777;
+}
+
+
+/* Card Container */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+
+/* Service Card */
+
+.service-card {
+
+    width: 300px;
+    height: 300px;
+
+    background-color: white;
+
+    border: 1px solid #ddd;
+
+    border-top: 5px solid #b5121b;
+
+    padding: 25px;
+
+    margin: 5px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+
+    display: flex;
+    flex-direction: column;
+
+    transition: 0.3s;
+}
+
+
+/* Card Hover Effect */
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.13);
+    border-color: #b5121b;
+}
+
+
+/* Card Icon */
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+
+/* Card Heading */
+
+.service-card h3 {
+    color: #b5121b;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+
+/* Card Description */
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+}
+
+
+/* Card Footer */
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.card-footer span {
+    font-size: 11px;
+    color: #888;
+}
+
+.card-footer a {
+    color: #b5121b;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* About Section */
+
+.about-section {
+    background-color: white;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #b5121b;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* Contact Section */
+
+.contact-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact-section h2 {
+    color: #b5121b;
+    margin-bottom: 12px;
+}
+
+.contact-section p {
+    margin-bottom: 20px;
+}
+
+.contact-section a {
+    display: inline-block;
+    background-color: #b5121b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #ccc;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+}
